@@ -1,0 +1,55 @@
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.block-1 .box-x {
+    float: right;
+}
+
+.block-1::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.left-col {
+    float: left;
+    width: 20%;
+}
+
+.block-3 {
+    float: left;
+    width: 60%;
+}
+
+.block-4 {
+    float: right;
+    width: 20%;
+}
+
+.main-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.block-6 {
+    clear: both;
+}
+
+.block-6 .box-y {
+    float: left;
+}
+
+.block-6 .content {
+    float: right;
+    padding-top: 5px;
+}
+
+.block-6::after {
+    content: "";
+    display: table;
+    clear: both;
+}
