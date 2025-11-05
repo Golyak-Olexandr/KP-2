@@ -1,5 +1,6 @@
 .wrapper {
-    width: 90%;
+    width: 100%;
+    max-width: 1400px;
     margin: 0 auto;
     min-height: 100vh;
 }
@@ -52,4 +53,19 @@
     content: "";
     display: table;
     clear: both;
+}
+
+@media (max-width: 768px) {
+    .left-col,
+    .block-3,
+    .block-4 {
+        float: none;
+        width: 100%;
+    }
+    .left-col {
+        display: flex;
+    }
+    .block-2, .block-5 {
+        width: 50%;
+    }
 }
